@@ -1,0 +1,1 @@
+export const IMPORTED_ACCOUNT_DEFAULT_PASSWORD = "Refudan123!";
