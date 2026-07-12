@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node \"C:/Users/72919/.claude/skills/web-access/scripts/check-deps.mjs\")",
+      "Bash(\"C:/Users/72919/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe/bun-windows-x64/bun.exe\" run *)",
+      "WebFetch(domain:xhslink.com)",
+      "Bash(\"C:/Users/72919/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe/bun-windows-x64/bun.exe\" --cwd \"D:/SchoolMate/re_fdu/packages/contracts\" run typecheck)",
+      "Bash(\"C:/Users/72919/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe/bun-windows-x64/bun.exe\" --cwd \"D:/SchoolMate/re_fdu/apps/app\" run typecheck)",
+      "Bash(\"C:/Users/72919/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe/bun-windows-x64/bun.exe\" --cwd \"D:/SchoolMate/re_fdu/apps/app\" run build)",
+      "Bash(\"C:/Users/72919/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe/bun-windows-x64/bun.exe\" -e \"import { Database } from 'bun:sqlite'; const db = new Database\\('D:/SchoolMate/re_fdu/data/re-fudan.sqlite'\\); console.log\\(JSON.stringify\\({ profiles: db.query\\('select id, display_name, source, privacy_level from profiles'\\).all\\(\\), signals: db.query\\('select id, category, confidence, privacy_level from profile_signals where profile_id = ?'\\).all\\('xhs-plum'\\) }, null, 2\\)\\);\")",
+      "Bash(node \"C:/Users/72919/.claude/skills/web-access/scripts/check-deps.mjs\" --browser edge)",
+      "Bash(python \"D:/SchoolMate/re_fdu/scripts/extract_xhs_profile.py\" --identifier 193190562 --display-name-hint \"P.L.U.M\" --max-notes 20)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('D:/SchoolMate/re_fdu/scripts/extract_xhs_profile.py', doraise=True\\); print\\('Syntax OK'\\)\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'Proxy OK, {len\\(d\\) if isinstance\\(d,list\\) else 0} targets'\\)\")",
+      "Bash(node \"D:/SchoolMate/.claude/skills/web-access/scripts/check-deps.mjs\" --browser edge)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('scripts/extract_xhs_profile.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python scripts/extract_xhs_profile.py --identifier 193190562 --display-name-hint \"P.L.U.M\" --max-notes 20)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from second_me_integration import init_second_me_client, sync_profile_to_second_me, fetch_profile_from_second_me, fetch_embedding; print\\('All imports OK'\\)\")",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; python run_profile_pipeline.py --xhs-output outputs/xhs_profile.json --user-id RE_FUDAN_PLU_M --name \"P.L.U.M\")",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; echo \"=== run_extraction ===\"; python run_extraction.py --help; echo \"=== extract_xhs_profile ===\"; python extract_xhs_profile.py --help; echo \"=== note_collector ===\"; python note_collector.py --help; echo \"=== content_analyzer ===\"; python content_analyzer.py --help; echo \"=== profile_synthesizer ===\"; python profile_synthesizer.py --help)",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; python run_profile_pipeline.py --xhs-output outputs/xhs_profile.json --user-id TEST --name Test 2>&1 | Select-Object -First 5)",
+      "Bash(python run_extraction.py --identifier Paaaablo --display-name-hint Paaaablo --no-analyze)",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; python run_extraction.py --identifier Paaaablo --display-name-hint Paaaablo --no-analyze)",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; python run_extraction.py --identifier 5368061892 --display-name-hint Paaaablo --no-analyze)",
+      "PowerShell(Set-Location D:\\\\SchoolMate\\\\re_fdu; $env:PYTHONIOENCODING='utf-8'; python run_extraction.py --raw-input outputs/raw_notes.json)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('platform_collectors.py', encoding='utf-8'\\).read\\(\\)\\); print\\('platform_collectors.py: syntax OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('run_multiplatform_extraction.py', encoding='utf-8'\\).read\\(\\)\\); print\\('run_multiplatform_extraction.py: syntax OK'\\)\")"
+    ]
+  }
+}

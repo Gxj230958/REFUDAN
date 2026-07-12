@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:develop.second.me)",
+      "WebSearch",
+      "Bash(curl -sL \"https://develop.second.me/skill.md\")",
+      "WebFetch(domain:agentskills.so)",
+      "Bash(curl -sL \"https://agentskills.so/skills/mindverse-second-me-skills-secondme\")",
+      "Bash(curl -sL \"https://develop.second.me/skill.md\" --connect-timeout 10)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/Mindverse/second-me-skills/main/skills/secondme/SKILL.md\")",
+      "Bash(curl *)",
+      "Bash(python3 -c \"import sys, json, re; html = sys.stdin.read\\(\\); matches = re.findall\\(r'rawContent[\\\\\"']\\\\s*:\\\\s*[\\\\\"']\\([^\\\\\"']+\\)', html\\); print\\('\\\\n---MATCH---\\\\n'.join\\(matches[:3]\\)\\)\")",
+      "Bash(python3 -c \"import sys, json; data = json.load\\(sys.stdin\\); [print\\(d['name'], d['type']\\) for d in data]\")",
+      "Bash(npx skills *)",
+      "Bash(mkdir -p \"D:/SchoolMate/.claude/skills/\")",
+      "Bash(cp -r __TRACKED_VAR__/.agents/skills/secondme-dev-assistant/ D:/SchoolMate/.claude/skills/secondme-dev-assistant/)",
+      "Bash(git clone *)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh repo *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "Skill(web-access)",
+      "Skill(web-access:*)",
+      "Bash(bun --cwd \"D:/SchoolMate/re_fdu/packages/contracts\" run typecheck)",
+      "Bash(powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"irm bun.sh/install.ps1 | iex\")",
+      "Bash(python run_pipeline.py --accounts 193190562 --no-analyze --json-output)"
+    ]
+  }
+}
